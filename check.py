@@ -14,6 +14,7 @@ CASES = [('BubbleSort', '', '[0, 1, 2, 3, 5, 6, 7]'),
 with TemporaryDirectory() as out:
     sources = sorted(str(p) for p in Path(__file__).parent.rglob("*.java"))
     run(["javac", "-d", out, *sources], check=True, timeout=60)
+    run(["java", "-ea", "-cp", out, "BoundaryChecks"], check=True, timeout=8)
     for main, data, expected in CASES:
         result = run(["java", "-cp", out, main], input=data, text=True,
                      capture_output=True, timeout=8, check=True)
