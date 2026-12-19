@@ -1,8 +1,8 @@
 import java.util.Arrays;
 
-public class SetmisMatrix {
+public class SetMismatch {
     public static void main(String[] args) {
-        int[] arr = {1,2,3,4,5};
+        int[] arr = {1,2,2,4};
         int[] result = missingNumber(arr);
         System.out.println(Arrays.toString(result));
 
@@ -11,7 +11,7 @@ public class SetmisMatrix {
         int i = 0;
         while(i < arr.length){
             int correctIndex = arr[i]-1;
-            if(arr[i] < arr.length && arr[i] != arr[correctIndex])
+            if(arr[i] <= arr.length && arr[i] != arr[correctIndex])
             {
                 swap(arr, i, correctIndex);
             }
@@ -22,7 +22,7 @@ public class SetmisMatrix {
         for(int ind = 0; ind < arr.length;ind++)
         {
             if(arr[ind] != ind +1){
-                return new int[] {ind ,ind+1};
+                return new int[] {arr[ind], ind + 1};
             }
         }
         return new int[] {-1,-1};

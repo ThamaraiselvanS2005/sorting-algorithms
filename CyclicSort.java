@@ -1,5 +1,3 @@
-package Sorting;
-
 import java.util.Arrays;
 
 public class CyclicSort {
@@ -33,4 +31,3 @@ public class CyclicSort {
         arr[b] = temp;
     }
 }
-

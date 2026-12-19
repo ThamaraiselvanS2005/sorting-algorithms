@@ -1,5 +1,3 @@
-package Sorting;
-
 import java.util.Arrays;
 
 public class BubbleSort {
@@ -26,4 +24,3 @@ public class BubbleSort {
         }
     }
 }
-
